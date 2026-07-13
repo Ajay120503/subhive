@@ -30,3 +30,6 @@ pnpm-debug.log*
 # Uploads (local dev)
 uploads/
 tmp/
+
+# Seed data (local dev only)
+apps/server/src/utils/seed*.ts
